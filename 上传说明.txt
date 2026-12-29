@@ -1,0 +1,11 @@
+智慧图解·辻路：41张原图的网页上传包
+
+将压缩包解压，把 archive 文件夹完整上传至 GitHub 仓库 wangcaleb258/zhihuitujie 的根目录。
+上传成功并等待 GitHub Pages 部署后，访问：
+https://wangcaleb258.github.io/zhihuitujie/archive/
+
+此方式不会覆盖现有网站首页。
+请勿只上传ZIP；GitHub Pages需要解压后的 archive 文件夹及其中所有文件。
+文件夹包含41张原图、catalog.json和index.html。
+七大分类均已建立；本批图片不一定覆盖全部类别。
+同主题不同版本暂时保留。
