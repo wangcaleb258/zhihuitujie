@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "title": "灵修的七个陷阱",
+    "image": "images/poster-01.jpg",
+    "category": "灵命成长",
+    "tags": [
+      "灵修",
+      "生命",
+      "真理",
+      "群体",
+      "独处"
+    ],
+    "source": "李柏恒牧师《属灵人也可以重来》",
+    "status": "待审校",
+    "date": "",
+    "description": ""
+  },
+  {
+    "id": 2,
+    "title": "从修补到重建",
+    "image": "images/poster-02.jpg",
+    "category": "灵命成长",
+    "tags": [
+      "新年",
+      "路易斯",
+      "返璞归真",
+      "更新"
+    ],
+    "source": "路易斯《返璞归真》230页",
+    "status": "待审校",
+    "date": "",
+    "description": ""
+  },
+  {
+    "id": 3,
+    "title": "现代巨型教会",
+    "image": "images/poster-03.jpg",
+    "category": "教会与牧养",
+    "tags": [
+      "教会",
+      "增长",
+      "灵命",
+      "牧养"
+    ],
+    "source": "",
+    "status": "待审校",
+    "date": "",
+    "description": ""
+  },
+  {
+    "id": 4,
+    "title": "神圣的职分",
+    "image": "images/poster-04.jpg",
+    "category": "教会与牧养",
+    "tags": [
+      "职分",
+      "牧者",
+      "服事"
+    ],
+    "source": "",
+    "status": "待审校",
+    "date": "",
+    "description": ""
+  },
+  {
+    "id": 5,
+    "title": "基督徒育儿（第二期）",
+    "image": "images/poster-05.jpg",
+    "category": "婚姻与家庭",
+    "tags": [
+      "亲子",
+      "教养",
+      "家庭",
+      "孩子"
+    ],
+    "source": "",
+    "status": "待审校",
+    "date": "",
+    "description": ""
+  },
+  {
+    "id": 6,
+    "title": "信心与怀疑",
+    "image": "images/poster-06.jpg",
+    "category": "信仰与神学",
+    "tags": [
+      "信心",
+      "怀疑",
+      "信靠"
+    ],
+    "source": "",
+    "status": "待审校",
+    "date": "",
+    "description": ""
+  }
+]
